@@ -36,7 +36,7 @@ This is where the PAYONE Integrations Team publishes its shop plugins, SDKs and 
 
 * [MCP server](https://github.com/PAYONE-GmbH/omnichannel-mcp)
 
-## PAYONE payment plugins
+## PAYONE DCP plugins (classic)
 
 * [Shopware 6](https://github.com/PAYONE-GmbH/shopware-6)
 * [Shopware 5](https://github.com/PAYONE-GmbH/shopware-5)
