@@ -35,6 +35,7 @@ This is where the PAYONE Integrations Team publishes its shop plugins, SDKs and 
 ### Tools
 
 * [MCP server](https://github.com/PAYONE-GmbH/omnichannel-mcp)
+* [Magento 2 Simple Protect template](https://github.com/PAYONE-GmbH/magento-2-simple-protect)
 
 ## PAYONE DCP plugins (classic)
 
@@ -48,7 +49,7 @@ This is where the PAYONE Integrations Team publishes its shop plugins, SDKs and 
 
 ## Examples
 
-* [Checkout demo](https://github.com/PAYONE-GmbH/checkout-demo)
+* [Apple Pay demo app](https://github.com/PAYONE-GmbH/prototype-applepay)
 * [Automatic credit card type detection](https://github.com/PAYONE-GmbH/auto-credit-card-detection-example)
 
 ## Support and security
