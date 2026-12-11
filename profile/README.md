@@ -1,6 +1,9 @@
 <div align="center">
 
-<img src="https://github.com/PAYONE-GmbH/.github/raw/main/profile/payone-logo.svg" height="60" alt="PAYONE logo">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/PAYONE-GmbH/.github/raw/main/profile/payone-logo-white.svg">
+  <img src="https://github.com/PAYONE-GmbH/.github/raw/main/profile/payone-logo-blue.svg" width="240" alt="PAYONE logo">
+</picture>
 
 ### Payment plugins, SDKs and tools by the PAYONE Integrations Team
 
