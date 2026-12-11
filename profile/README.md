@@ -35,7 +35,6 @@ This is where the PAYONE Integrations Team publishes its shop plugins, SDKs and 
 ### Tools
 
 * [MCP server](https://github.com/PAYONE-GmbH/omnichannel-mcp)
-* [Magento 2 Simple Protect template](https://github.com/PAYONE-GmbH/magento-2-simple-protect)
 
 ## PAYONE DCP plugins (classic)
 
@@ -46,6 +45,10 @@ This is where the PAYONE Integrations Team publishes its shop plugins, SDKs and 
 * [WooCommerce](https://github.com/PAYONE-GmbH/woocommerce-3)
 * [OXID 7](https://github.com/PAYONE-GmbH/oxid-7)
 * [OXID 6](https://github.com/PAYONE-GmbH/oxid-6)
+
+### Tools
+
+* [Magento 2 Simple Protect template](https://github.com/PAYONE-GmbH/magento-2-simple-protect)
 
 ## Examples
 
