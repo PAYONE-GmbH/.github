@@ -28,14 +28,12 @@ This is where the PAYONE Integrations Team publishes its shop plugins, SDKs and 
 
 * [Shopware 6](https://github.com/PAYONE-GmbH/PAYONE-Commerce-Platform-shopware-6-Plugin)
 * [Magento 2](https://github.com/PAYONE-GmbH/PAYONE-Commerce-Platform-Magento2-Plugin)
-* [Magento 2 Hyvä checkout](https://github.com/PAYONE-GmbH/PayoneCommercePlatform-Magento2-hyva)
 * [Salesforce Commerce Cloud cartridge](https://github.com/PAYONE-GmbH/PAYONE-Commerce-Platform-Salesforce-Cartridge)
 * [SAP Commerce backend](https://github.com/PAYONE-GmbH/PAYONE-Commerce-Platform-SAP-backend)
 * [SAP Commerce frontend](https://github.com/PAYONE-GmbH/PAYONE-Commerce-Platform-SAP-frontend)
 
-### API and tools
+### Tools
 
-* [API definition](https://github.com/PAYONE-GmbH/CommercePlatformAPI)
 * [MCP server](https://github.com/PAYONE-GmbH/omnichannel-mcp)
 
 ## PAYONE payment plugins
