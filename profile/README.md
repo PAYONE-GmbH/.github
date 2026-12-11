@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://github.com/PAYONE-GmbH.png" height="90" alt="PAYONE logo">
+<img src="https://github.com/PAYONE-GmbH/.github/raw/main/profile/payone-logo.svg" height="60" alt="PAYONE logo">
 
 ### Payment plugins, SDKs and tools by the PAYONE Integrations Team
 
